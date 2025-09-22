@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Study Planner</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="planner-container">
+
+        <h1 class="header-title">Smart Study Planner</h1>
+        <p class="header-subtitle">Organize your tasks and track your progress efficiently.</p>
+
+        <form id="task-form" class="task-form">
+            <input type="text" id="task-input" placeholder="What do you need to study?" required>
+            <div class="input-group">
+                <select id="task-type-input" class="task-type-select">
+                    <option value="onetime">One-Time Task</option>
+                    <option value="weekly">Weekly Task</option>
+                </select>
+                <select id="day-select" class="day-select hidden">
+                    <option value="Sunday">Sunday</option>
+                    <option value="Monday">Monday</option>
+                    <option value="Tuesday">Tuesday</option>
+                    <option value="Wednesday">Wednesday</option>
+                    <option value="Thursday">Thursday</option>
+                    <option value="Friday">Friday</option>
+                    <option value="Saturday">Saturday</option>
+                </select>
+                <input type="date" id="due-date-input" class="due-date-input">
+            </div>
+            <button type="submit" class="add-task-btn">Add Task</button>
+        </form>
+
+        <div class="progress-section">
+            <h2 class="progress-title">My Progress</h2>
+            <div class="progress-bar-container">
+                <div id="progress-bar" class="progress-bar"></div>
+                <div id="progress-text" class="progress-text">0%</div>
+            </div>
+        </div>
+
+        <div class="weekly-timeline-section">
+            <h2 class="section-title">Weekly Timeline</h2>
+            <div class="timeline-container" id="timeline-container">
+            </div>
+        </div>
+
+        <div class="task-list-section">
+            <h2 class="section-title">All Tasks</h2>
+            <div id="task-list" class="task-list">
+                <p id="empty-message" class="empty-message">Your study planner is empty. Add a task to get started!</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
